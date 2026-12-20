@@ -1,0 +1,6 @@
+{
+  "name": "বাকি খাতা",
+  "description": "সহজ, দ্রুত ও অফলাইন-ফার্স্ট দোকানের হিসাব, বাকি-জমা এবং দৈনিক বিক্রির খাতা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
